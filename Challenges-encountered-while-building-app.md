@@ -1,11 +1,14 @@
 # Issues encounter while building app
 
-1. Implementing drag and drop elements for the ticket board.  Not as familiar with JS
+### 1. Implementing drag and drop elements for the ticket board.  
+Not as familiar with JS
 
-2. Finding good project structure.  IE Controller for each view?, Controller for related views?, functions in classes for creating/loading/deleting bugs or REST/HTTP operations through controller, what interfaces to use?
+### 2. Finding good project structure.  
+IE Controller for each view?, Controller for related views?, functions in classes for creating/loading/deleting bugs or REST/HTTP operations through controller, what interfaces to use?
 
-3. Started with Dapper for DB context, so different setup and query implementation than EF.  Switched over because I decided to use Identity for user login and could use the same DB context for CRUD operations instead of having 2 different contexts.
-## EF process invovled setting up classes which represent the DB tables and adding migration.
+### 3. Started with Dapper for DB context, so different setup and query implementation than EF.  
+Switched over because I decided to use Identity for user login and could use the same DB context for CRUD operations instead of having 2 different contexts.
+EF process invovled setting up classes which represent the DB tables and adding migration.
 
 4. Took a few days to get Identity login working.  (NEW CONCEPT AND IMPLEMENTATION FOR ME, SO IT WAS COMPLETE LEARNING PROCESS). 
 Made AccountController which took in AppUser and SignInManager Classes
