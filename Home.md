@@ -1,3 +1,5 @@
+# Going to write in depth guide once I get closer to completing.  Too much changing going on at the moment.
+---------------------------------------------------------------------------------------------------------------------------------------------------
 # Issues encounter while building app
 
 ### 1. Implementing drag and drop elements for the ticket board.  
