@@ -1,4 +1,4 @@
-# Going to write in depth guide once I get closer to completing.  Too much changing going on at the moment.
+# Going to write a more in depth guide once I get closer to completing.  Too much changing going on at the moment.
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 # Issues encounter while building app
 
@@ -10,7 +10,7 @@ IE Controller for each view?, Controller for related views?, functions in classe
 
 ### 3. Started with Dapper for DB context, so different setup and query implementation than EF.  
 Switched over because I decided to use Identity for user login and could use the same DB context for CRUD operations instead of having 2 different contexts.
-EF process invovled setting up classes which represent the DB tables and adding migration.
+EF process involved setting up classes which represent the DB tables and adding migration.
 
 ### 4. Took a few days to get Identity login working.  
 (NEW CONCEPT AND IMPLEMENTATION FOR ME, SO IT WAS COMPLETE LEARNING PROCESS). 
