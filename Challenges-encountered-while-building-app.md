@@ -1,4 +1,4 @@
-Issues encounter while building app
+##Issues encounter while building app
 
 1. Implementing drag and drop elements for the ticket board.  Not as familiar with JS
 
