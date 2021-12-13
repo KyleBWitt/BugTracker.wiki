@@ -19,5 +19,7 @@ Checks if user is already created and if not instantiates new AppUser and fills 
 ### 5. Had to backtrack to refactor all the functionality of Loading/Creating bugs through class functions and using Dapper to Controller requests and using EF
 
 ### 6.Overall consolidation of repeated code to make for cleaner project
+Trying to stay mindful of DRY principle to assure I'm not unnecessarily writing code where I don't need to.
 
-### 7.First time using GreenSock for animation.  Very cool
+### 7.First time using GreenSock for animation.  
+Very cool
